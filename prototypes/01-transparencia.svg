@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780" font-family="Arial, sans-serif">
+  <!-- Fundo da tela -->
+  <rect x="0" y="0" width="360" height="780" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="360" height="780" rx="24" fill="none" stroke="#BDC3C7" stroke-width="2"/>
+
+  <!-- Barra de status -->
+  <rect x="0" y="0" width="360" height="40" rx="24" fill="#2C3E50"/>
+  <rect x="0" y="20" width="360" height="20" fill="#2C3E50"/>
+  <text x="20" y="26" fill="#FFFFFF" font-size="13" font-weight="bold">9:41</text>
+  <circle cx="335" cy="21" r="5" fill="#FFFFFF"/>
+
+  <!-- Avatar do assistente -->
+  <circle cx="180" cy="110" r="42" fill="#3498DB"/>
+  <circle cx="180" cy="110" r="42" fill="none" stroke="#2C3E50" stroke-width="2"/>
+  <text x="180" y="124" fill="#FFFFFF" font-size="40" text-anchor="middle">&#128075;</text>
+
+  <!-- Titulo acolhedor -->
+  <text x="180" y="185" fill="#2C3E50" font-size="26" font-weight="bold" text-anchor="middle">Olá! Eu sou o Conecta</text>
+  <text x="180" y="218" fill="#2C3E50" font-size="15" text-anchor="middle">Eu te ajudo a usar o Meu INSS,</text>
+  <text x="180" y="240" fill="#2C3E50" font-size="15" text-anchor="middle">passo a passo.</text>
+
+  <!-- Bloco: O que eu faço -->
+  <rect x="24" y="268" width="312" height="140" rx="16" fill="#FFFFFF" stroke="#BDC3C7" stroke-width="1.5"/>
+  <!-- Escudo com check -->
+  <path d="M46 290 L62 284 L78 290 L78 306 Q78 318 62 324 Q46 318 46 306 Z" fill="#2ECC71"/>
+  <path d="M55 304 L60 309 L70 297" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="92" y="300" fill="#2C3E50" font-size="17" font-weight="bold">O que eu faço</text>
+  <text x="46" y="340" fill="#2C3E50" font-size="13">Leio só os textos dos botões da tela</text>
+  <text x="46" y="360" fill="#2C3E50" font-size="13">para te mostrar onde tocar.</text>
+  <text x="46" y="388" fill="#2C3E50" font-size="13">Apareço com dicas em cima do app</text>
+  <text x="46" y="404" fill="#2C3E50" font-size="13">do Meu INSS.</text>
+
+  <!-- Bloco: O que eu NÃO faço -->
+  <rect x="24" y="424" width="312" height="162" rx="16" fill="#FFFFFF" stroke="#BDC3C7" stroke-width="1.5"/>
+  <!-- Escudo com X -->
+  <path d="M46 446 L62 440 L78 446 L78 462 Q78 474 62 480 Q46 474 46 462 Z" fill="#2C3E50"/>
+  <path d="M55 453 L69 467 M69 453 L55 467" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="92" y="456" fill="#2C3E50" font-size="17" font-weight="bold">O que eu NÃO faço</text>
+  <text x="46" y="496" fill="#2C3E50" font-size="13">Não leio a sua senha.</text>
+  <text x="46" y="520" fill="#2C3E50" font-size="13">Não guardo os seus dados.</text>
+  <text x="46" y="544" fill="#2C3E50" font-size="13">Nunca peço a senha do Gov.br.</text>
+  <text x="46" y="572" fill="#3498DB" font-size="13" font-weight="bold">Você está seguro comigo. &#128153;</text>
+
+  <!-- Botão grande azul -->
+  <rect x="24" y="612" width="312" height="60" rx="30" fill="#3498DB"/>
+  <text x="180" y="650" fill="#FFFFFF" font-size="19" font-weight="bold" text-anchor="middle">Entendi, pode continuar</text>
+
+  <!-- Rodapé -->
+  <text x="180" y="720" fill="#BDC3C7" font-size="12" text-anchor="middle">Conecta Cidadão &#8226; passo 1 de 2</text>
+</svg>

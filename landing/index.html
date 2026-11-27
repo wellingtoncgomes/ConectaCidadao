@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conecta Cidadão: um app que guia o seu toque na tela real do Meu INSS, passo a passo, como um neto virtual. Resolva seus benefícios sozinho, sem depender de ninguém." />
+  <meta name="theme-color" content="#2C3E50" />
+  <title>Conecta Cidadão — seu neto virtual para usar o Meu INSS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho / navegação -->
+  <header class="site-header" id="topo">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="#topo" aria-label="Conecta Cidadão, voltar ao topo">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-dot"></span>
+        </span>
+        <span class="brand-name">Conecta&nbsp;Cidadão</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#problema">O problema</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#persona">Para quem é</a></li>
+        <li><a class="nav-cta" href="#acao">Quero testar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Seu neto virtual para o Meu INSS</p>
+          <h1 id="hero-titulo">Resolva seus benefícios do INSS <span class="highlight">sem depender de ninguém</span>.</h1>
+          <p class="lead">
+            O Conecta Cidadão desenha uma faixa azul na tela do seu celular e mostra,
+            passo a passo, exatamente onde tocar — e explica o que cada botão faz
+            <strong>antes</strong> de você clicar. Com paciência e em linguagem simples.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="demo/index.html">Ver demonstração</a>
+            <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+          </div>
+          <ul class="hero-badges" aria-label="Garantias do aplicativo">
+            <li>Nunca pede sua senha do Gov.br</li>
+            <li>Funciona dentro do app oficial</li>
+            <li>Feito para quem tem pressa de aprender</li>
+          </ul>
+        </div>
+
+        <!-- Mockup de celular com a faixa azul, feito em HTML/CSS puro -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="screen-bar">Meu INSS</div>
+              <div class="screen-row">Meus benefícios</div>
+              <div class="screen-row">Extrato de pagamento</div>
+              <div class="screen-row screen-row--target">
+                Pedir aposentadoria
+                <span class="blue-band">
+                  <span class="blue-band-finger">👆</span>
+                  <span class="blue-band-text">Toque aqui para começar</span>
+                </span>
+              </div>
+              <div class="screen-row">Agendar atendimento</div>
+            </div>
+          </div>
+          <p class="phone-caption" aria-hidden="true">A faixa azul guia o seu toque.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- O PROBLEMA -->
+    <section class="section section--problema" id="problema" aria-labelledby="problema-titulo">
+      <div class="container reveal">
+        <p class="eyebrow eyebrow--center">O problema</p>
+        <h2 id="problema-titulo">Usar o Meu INSS sozinho assusta.</h2>
+        <p class="section-intro">
+          Muita gente não sabe qual serviço procurar e trava no meio do caminho:
+          senhas, validações e palavras difíceis. Aí só resta pedir ajuda ao filho,
+          à nora — ou pagar alguém para resolver. Isso custa tempo, dinheiro e autonomia.
+        </p>
+        <ul class="cards">
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">🤔</span>
+            <h3>Não sei por onde começar</h3>
+            <p>São muitos menus e termos burocráticos. Qual deles resolve o meu caso?</p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">😰</span>
+            <h3>Tenho medo de errar</h3>
+            <p>E se eu clicar no lugar errado? E se eu cair em um golpe ou perder meus dados?</p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">📞</span>
+            <h3>Dependo dos outros</h3>
+            <p>Preciso esperar alguém com tempo para me ajudar — ou pagar por isso.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section section--como" id="como-funciona" aria-labelledby="como-titulo">
+      <div class="container reveal">
+        <p class="eyebrow eyebrow--center">A solução</p>
+        <h2 id="como-titulo">Um app que guia o seu toque na tela de verdade.</h2>
+        <p class="section-intro">
+          Você diz o que precisa com as suas próprias palavras. O Conecta Cidadão
+          lê a tela do Meu INSS e desenha uma <strong>faixa azul</strong> em cima do
+          botão certo, explicando o que ele faz. Em três passos, do começo ao fim.
+        </p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Descobrir</h3>
+            <p>Conte o que você quer resolver. O app encontra o serviço certo para o seu caso.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Concluir</h3>
+            <p>A faixa azul mostra onde tocar, passo a passo, até o pedido ficar pronto.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Ganhar autonomia</h3>
+            <p>Você aprende fazendo. Da próxima vez, resolve sozinho e com confiança.</p>
+          </li>
+        </ol>
+        <p class="assurance">
+          <span aria-hidden="true">🔒</span>
+          O Conecta Cidadão <strong>nunca pede a sua senha do Gov.br</strong> e não
+          muda nada no site do governo. Ele só te acompanha, como um neto paciente ao seu lado.
+        </p>
+      </div>
+    </section>
+
+    <!-- PERSONA -->
+    <section class="section section--persona" id="persona" aria-labelledby="persona-titulo">
+      <div class="container reveal">
+        <p class="eyebrow eyebrow--center">Para quem é</p>
+        <h2 id="persona-titulo">Feito para a Dona Sueli.</h2>
+        <div class="persona">
+          <div class="persona-avatar" aria-hidden="true">
+            <span class="persona-initial">S</span>
+          </div>
+          <div class="persona-body">
+            <p class="persona-headline">
+              Sueli, 58 anos. Usa o WhatsApp todo dia, mas evita fazer cadastros novos.
+            </p>
+            <p>
+              Ela quer resolver os benefícios do INSS sem precisar chamar o filho ou a nora
+              toda vez. Tem pressa de aprender, só precisa de alguém com paciência para mostrar
+              o caminho — sem pressa e sem palavras difíceis.
+            </p>
+            <ul class="persona-tags" aria-label="Características da persona">
+              <li>55 a 60 anos</li>
+              <li>Baixa familiaridade digital</li>
+              <li>Quer autonomia</li>
+              <li>Valoriza segurança</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section--acao" id="acao" aria-labelledby="acao-titulo">
+      <div class="container reveal">
+        <h2 id="acao-titulo">Quer ser um dos primeiros a testar?</h2>
+        <p class="section-intro">
+          Entre para a lista de espera e ajude a construir um Meu INSS que qualquer pessoa
+          consegue usar — sozinha, com segurança e sem medo de errar.
+        </p>
+        <div class="hero-actions hero-actions--center">
+          <a class="btn btn-primary btn-lg" href="#">Quero testar o Conecta Cidadão</a>
+          <a class="btn btn-ghost" href="#">Entrar na lista de espera</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Conecta Cidadão</p>
+        <p class="footer-tagline">Tecnologia com paciência, para a autonomia de todos.</p>
+      </div>
+      <p class="footer-note">
+        Projeto acadêmico desenvolvido na disciplina de Empreendedorismo.
+        Conteúdo ilustrativo, sem vínculo oficial com o INSS ou o Gov.br.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

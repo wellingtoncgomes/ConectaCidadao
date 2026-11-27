@@ -1,0 +1,42 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Modo Exploração — mapas de telas capturados do Meu INSS.
+# Contêm dados pessoais (PII) reais do dispositivo de teste: NÃO comitar.
+# O arquivo bruto e a cópia anonimizada ficam fora do controle de versão.
+/conecta_screenmap.json
+/conecta_screenmap.sanitized.json
+conecta_screenmap*.json
+# --- Android / Kotlin build & artefatos ---
+*.apk
+*.aab
+/app/build
+.kotlin/
+captures/
+.cxx/
+
+# --- IDE ---
+.idea/
+
+# --- Logs ---
+*.log
+
+# --- Segredos / chaves (NUNCA comitar) ---
+*.keystore
+*.jks
+secrets.properties
+*.secrets
+api_keys*

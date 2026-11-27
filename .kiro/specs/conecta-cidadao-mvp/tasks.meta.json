@@ -1,0 +1,542 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Verificar que o projeto compila após as edições do domínio": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795563221725
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795566938537
+      }
+    ],
+    "2.1 Adicionar strings pt-BR novas e revisar o tom em `strings.xml`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795566946238
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568748176
+      }
+    ],
+    "9.1 Configurar dependência de testes de propriedade (jqwik)": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795566947296
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568748963
+      }
+    ],
+    "2. Base de strings em português (fundação da UI)": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568748257
+      }
+    ],
+    "9. Testes do domínio de navegação": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568749017
+      }
+    ],
+    "11.1 Escrever `docs/business-model-canvas.md`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568756818
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569593801
+      }
+    ],
+    "12.1 Criar a landing page estática em `landing/`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568758210
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569596090
+      }
+    ],
+    "13.1 Criar os protótipos SVG em `prototypes/`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568759650
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569592409
+      }
+    ],
+    "6.1 Implementar heurística de descarte em `StepGuideService.extractNodeInfo`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568761066
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795570048432
+      }
+    ],
+    "8.1 Mensagens de contingência local no overlay quando a IA está indisponível": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795568761849
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569595247
+      }
+    ],
+    "13. Entregável acadêmico — Protótipos SVG": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569592481
+      }
+    ],
+    "11. Entregável acadêmico — Business Model Canvas": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569593847
+      }
+    ],
+    "8. Resiliência: contingência local da IA": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569595289
+      }
+    ],
+    "12. Entregável acadêmico — Landing page": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569596147
+      }
+    ],
+    "3.1 Implementar `Tela_Transparencia` (Compose)": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795569604521
+      },
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795570047549
+      }
+    ],
+    "6. Privacidade: descarte de dados sensíveis": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795570048476
+      }
+    ],
+    "7.1 Implementar orientação de `Atendimento_Presencial`": [
+      {
+        "executionId": "3ec6fc74-81bf-4de4-9c3a-34febafae072",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795570059755
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795571020308
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795571758591
+      }
+    ],
+    "7. Encaminhamento ao atendimento presencial": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795571758647
+      }
+    ],
+    "3.2 Implementar gating de consentimento": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795571764042
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795572020097
+      }
+    ],
+    "3. Tela de transparência e consentimento informado": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795572020210
+      }
+    ],
+    "4.1 Implementar `Onboarding_Permissao` (Compose)": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795572024539
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795573624693
+      }
+    ],
+    "4.2 Re-checagem no `ON_RESUME` e gating da Chat_Screen": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795573633536
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795574140539
+      }
+    ],
+    "4. Onboarding de permissões com estados de sucesso": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795574140675
+      }
+    ],
+    "5.1 Refinar a `Chat_Screen` (bolhas, estados, acessibilidade)": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795574147105
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795575240212
+      },
+      {
+        "executionId": "d94e97e6-ed54-4dee-8510-7db861f4cd43",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795783068456
+      },
+      {
+        "executionId": "d94e97e6-ed54-4dee-8510-7db861f4cd43",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795784923058
+      }
+    ],
+    "5.2 Garantir mapeamento intenção → `InssGoal` e `setGoal`": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795575245046
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576061545
+      }
+    ],
+    "5. Refino da Chat_Screen e integração com o objetivo": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576061688
+      }
+    ],
+    "10. Checkpoint — garantir que tudo compila e os testes passam": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576155513
+      }
+    ],
+    "14. Checkpoint final — revisão dos entregáveis": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576171364
+      }
+    ],
+    "9.2 Testes de propriedade do `NavigationEngine`": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576790886
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795581932412
+      }
+    ],
+    "9.3 Testes de propriedade de `InssNavigationGraph` e `signatureOf`": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576792326
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795581933678
+      }
+    ],
+    "9.4 Testes de propriedade/exemplo de `GlobalState` e fluxos": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576793732
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795581935126
+      }
+    ],
+    "6.2 Teste unitário da heurística de sensibilidade": [
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795576794640
+      },
+      {
+        "executionId": "c2700f80-4d3b-4549-b0d7-c479a269c2f3",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795581936189
+      }
+    ],
+    "15.1 Criar o modelo de dados do mapa e o `ScreenMapper`": [
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795590305174
+      },
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795590623145
+      }
+    ],
+    "15.2 Integrar a captura no `StepGuideService`": [
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795590629541
+      },
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795610372254
+      }
+    ],
+    "15.3 Tela/controle de ativação do Modo Exploração": [
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795610377806
+      },
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795611269229
+      }
+    ],
+    "15.4 Teste unitário do `ScreenMapper`": [
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795610378875
+      },
+      {
+        "executionId": "2736771a-08ea-49a8-b4cb-758467c5ab44",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795611315042
+      }
+    ],
+    "15.5 Regenerar o `InssNavigationGraph` a partir do mapa capturado (BLOQUEADA — depende de dados do usuário)": [
+      {
+        "executionId": "3cb60ec7-94a8-4840-b2fa-6ed2b6a43b56",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795743006568
+      },
+      {
+        "executionId": "3cb60ec7-94a8-4840-b2fa-6ed2b6a43b56",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795744034593
+      },
+      {
+        "executionId": "319648a9-f66f-44fd-805a-23b9c0eebd34",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795744466443
+      },
+      {
+        "executionId": "319648a9-f66f-44fd-805a-23b9c0eebd34",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795744872642
+      },
+      {
+        "executionId": "99e30160-515b-4d94-a9f6-85b156a18a02",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795745759506
+      },
+      {
+        "executionId": "99e30160-515b-4d94-a9f6-85b156a18a02",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795746546109
+      },
+      {
+        "executionId": "4d8967c7-a7ed-4d21-9fae-f53f59d113d5",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795789778550
+      },
+      {
+        "executionId": "4d8967c7-a7ed-4d21-9fae-f53f59d113d5",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795791201719
+      },
+      {
+        "executionId": "3b15e93e-01b2-4095-ab67-dc21e0744cf0",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795796674975
+      },
+      {
+        "executionId": "3b15e93e-01b2-4095-ab67-dc21e0744cf0",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795797756006
+      }
+    ],
+    "15. Modo Exploração (mapeamento da árvore de telas real)": [
+      {
+        "executionId": "8d8ef140-acb4-415b-8f54-07c246e990e4",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795620852940
+      }
+    ],
+    "16.1 Criar o `Learned_Graph_Store` (persistência JSON no armazenamento interno)": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795621848093
+      },
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795622218613
+      }
+    ],
+    "16.2 Integrar a persistência ao `NavigationEngine` (load no início, save debounced, save final)": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795622223616
+      },
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795733786609
+      }
+    ],
+    "16.3 Realimentar a decisão com transições aprendidas confiáveis (`Limiar_De_Confianca`)": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795733792584
+      },
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795734311914
+      }
+    ],
+    "16.4 Controle de limpar o aprendizado na UI": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795733793726
+      },
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795734569682
+      }
+    ],
+    "16. Aprendizado de grafo dinâmico local (persistência + realimentação)": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795734569751
+      }
+    ],
+    "16.5 Testes do aprendizado local": [
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795734585168
+      },
+      {
+        "executionId": "19a288c6-ac58-48a2-ac0d-94d934a150cb",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795734921829
+      }
+    ],
+    "17.1 Criar uma demo web interativa em `landing/demo/` (`index.html` + `styles.css` + `script.js`) que SIMULA o Conecta Cidadão guiando o cidadão no Meu INSS, para a banca ver sem instalar o app.": [
+      {
+        "executionId": "beb230e6-97cc-46ee-b279-e979ba103b0e",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795810745732
+      },
+      {
+        "executionId": "beb230e6-97cc-46ee-b279-e979ba103b0e",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795812375262
+      },
+      {
+        "executionId": "88f4423a-0ae5-4221-8c0e-140268e4ba6d",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795813107518
+      },
+      {
+        "executionId": "88f4423a-0ae5-4221-8c0e-140268e4ba6d",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795814465707
+      }
+    ],
+    "17. Demo web para apresentação (simulação do produto no navegador)": [
+      {
+        "executionId": "beb230e6-97cc-46ee-b279-e979ba103b0e",
+        "chatSessionId": "sess_61bd8175-1dc5-4821-a9f7-803df089f441",
+        "timestamp": 1795812375386
+      }
+    ]
+  }
+}

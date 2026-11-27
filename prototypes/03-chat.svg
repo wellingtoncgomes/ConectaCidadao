@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780" font-family="Arial, sans-serif">
+  <!-- Fundo da tela -->
+  <rect x="0" y="0" width="360" height="780" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="360" height="780" rx="24" fill="none" stroke="#BDC3C7" stroke-width="2"/>
+
+  <!-- Barra de status -->
+  <rect x="0" y="0" width="360" height="40" rx="24" fill="#2C3E50"/>
+  <rect x="0" y="20" width="360" height="20" fill="#2C3E50"/>
+  <text x="20" y="26" fill="#FFFFFF" font-size="13" font-weight="bold">9:41</text>
+  <circle cx="335" cy="21" r="5" fill="#FFFFFF"/>
+
+  <!-- Cabeçalho -->
+  <rect x="0" y="40" width="360" height="64" fill="#2C3E50"/>
+  <circle cx="40" cy="72" r="20" fill="#3498DB"/>
+  <text x="40" y="80" fill="#FFFFFF" font-size="18" text-anchor="middle">&#128075;</text>
+  <text x="72" y="68" fill="#FFFFFF" font-size="19" font-weight="bold">Conecta Cidadão</text>
+  <text x="72" y="88" fill="#2ECC71" font-size="12">&#9679; online para te ajudar</text>
+
+  <!-- Bolha assistente 1 (clara, esquerda) -->
+  <rect x="20" y="128" width="240" height="70" rx="18" fill="#FFFFFF" stroke="#BDC3C7" stroke-width="1.5"/>
+  <text x="34" y="156" fill="#2C3E50" font-size="14">Oi! O que você precisa</text>
+  <text x="34" y="178" fill="#2C3E50" font-size="14">resolver hoje no INSS? &#128522;</text>
+
+  <!-- Bolha usuário (azul, direita) -->
+  <rect x="120" y="218" width="220" height="48" rx="18" fill="#3498DB"/>
+  <text x="330" y="247" fill="#FFFFFF" font-size="14" text-anchor="end">Quero ver meu extrato de pagamento</text>
+
+  <!-- Bolha assistente 2 (clara, esquerda) -->
+  <rect x="20" y="286" width="270" height="92" rx="18" fill="#FFFFFF" stroke="#BDC3C7" stroke-width="1.5"/>
+  <text x="34" y="314" fill="#2C3E50" font-size="14">Combinado! Vou te guiar.</text>
+  <text x="34" y="336" fill="#2C3E50" font-size="14">Abra o app do Meu INSS que</text>
+  <text x="34" y="358" fill="#2C3E50" font-size="14">eu apareço lá em cima. &#128153;</text>
+
+  <!-- Chips de sugestão -->
+  <text x="20" y="430" fill="#BDC3C7" font-size="12">Sugestões para você:</text>
+  <rect x="20" y="444" width="120" height="40" rx="20" fill="#FFFFFF" stroke="#3498DB" stroke-width="2"/>
+  <text x="80" y="469" fill="#3498DB" font-size="14" font-weight="bold" text-anchor="middle">Ver extrato</text>
+  <rect x="152" y="444" width="160" height="40" rx="20" fill="#FFFFFF" stroke="#3498DB" stroke-width="2"/>
+  <text x="232" y="469" fill="#3498DB" font-size="14" font-weight="bold" text-anchor="middle">Agendar perícia</text>
+
+  <!-- Campo de digitação + botão enviar -->
+  <rect x="0" y="700" width="360" height="80" fill="#FFFFFF"/>
+  <rect x="0" y="700" width="360" height="2" fill="#BDC3C7"/>
+  <rect x="20" y="718" width="256" height="48" rx="24" fill="#FFFFFF" stroke="#BDC3C7" stroke-width="1.5"/>
+  <text x="38" y="747" fill="#BDC3C7" font-size="14">Escreva aqui...</text>
+  <!-- Botão enviar -->
+  <circle cx="312" cy="742" r="24" fill="#3498DB"/>
+  <path d="M302 742 L322 742 M314 734 L322 742 L314 750" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

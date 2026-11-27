@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Conecta Cidadão</string>
+    <string name="accessibility_service_description">Este serviço lê apenas os nomes dos botões e os textos que aparecem na tela do Meu INSS, para explicar com calma o que fazer a seguir. Ele não lê senhas nem dados pessoais.</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Conecta Cidadão</string>
+    <string name="main_subtitle">Seu ajudante no Meu INSS</string>
+    <string name="setup_title">Vamos preparar tudo em 2 passinhos</string>
+    <string name="btn_activate_accessibility">1. Ativar a Acessibilidade</string>
+    <string name="btn_activate_overlay">2. Ativar a Janela de Ajuda</string>
+    <string name="btn_overlay_ok">2. Janela de Ajuda pronta ✅</string>
+    <string name="how_it_works_title">Como eu te ajudo:</string>
+    <string name="how_it_works_desc">Quando você abrir o Meu INSS, eu fico de olho na tela e mostro uma faixinha azul no topo explicando, com calma, o que cada botão faz antes de você tocar. Pode ir no seu tempo.</string>
+
+    <!-- Overlay -->
+    <string name="overlay_waiting">Só um instante, já vou te mostrar o próximo passo…</string>
+    <string name="overlay_info_desc">Informação</string>
+    <string name="overlay_close_desc">Fechar a faixa de ajuda</string>
+
+    <!-- Chatbot -->
+    <string name="chat_welcome">Oi! Que bom te ver por aqui. Eu sou seu ajudante e vou te acompanhar no Meu INSS. Me conte, com suas palavras, o que você precisa resolver hoje.</string>
+    <string name="chat_hint">Ex.: Quero ver quanto recebi este mês</string>
+    <string name="chat_btn_send">Enviar</string>
+    <string name="ai_response_inss">Entendi certinho! Vou te acompanhar passo a passo. Pode abrir o aplicativo do Meu INSS que eu fico aqui te ajudando. Sem pressa, viu?</string>
+    <string name="ai_response_unknown">Pode me explicar de outro jeito, com suas palavras? Assim eu entendo melhor o que você precisa. Por exemplo: \"quero ver meu pagamento\" ou \"preciso marcar uma perícia\".</string>
+    <string name="inst_inss_cpf">💡 Digite o seu CPF, aqueles mesmos números do seu documento, e toque em continuar.</string>
+    <string name="inst_inss_new_request">✅ Toque em \'Novo Pedido\' para começar.</string>
+    <string name="inst_inss_service_select">🔍 Procure por \'Aposentadoria\' na lista, ou escreva na barrinha de busca lá em cima.</string>
+    <string name="inst_inss_terms">📄 Leia com calma e toque em \'Próximo\' ou \'Continuar\', lá no finalzinho da tela.</string>
+    <string name="inst_inss_docs">📎 Agora vamos anexar seus documentos. Toque no sinal de mais (+) para enviar.</string>
+    <string name="inst_inss_finish">🏁 Estamos quase terminando! Confira seus dados e toque em \'Concluir\' para enviar.</string>
+    <string name="inst_inss_login_help">🔑 Toque em \'Entrar com gov.br\' para acessar as suas informações.</string>
+    <string name="inst_govbr_auth">🔐 Entre com a sua conta Gov.br para seguir em frente.</string>
+    <string name="inst_inss_contact_update">📞 O INSS está pedindo para conferir seus contatos. Veja se o telefone e o e-mail estão certos e toque em \'Atualizar\' ou \'Prosseguir\'.</string>
+
+    <!-- =================================================================== -->
+    <!-- Tela de Transparência (consentimento informado) -->
+    <!-- =================================================================== -->
+    <string name="transparency_title">Antes de começar, quero te explicar uma coisa</string>
+    <string name="transparency_intro">Para te ajudar, eu preciso ler o que aparece na tela do Meu INSS. Mas fique tranquilo(a): só olho os nomes dos botões e os textos, para te dizer onde tocar.</string>
+    <string name="transparency_reads_title">O que eu leio na tela:</string>
+    <string name="transparency_reads_item">Apenas os nomes dos botões e os textos que estão escritos, para te mostrar o próximo passo.</string>
+    <string name="transparency_not_title">O que eu nunca faço:</string>
+    <string name="transparency_not_password">Não leio a sua senha.</string>
+    <string name="transparency_not_cpf">Não guardo o CPF que você digita.</string>
+    <string name="transparency_not_bank">Não leio dados do seu banco nem do seu cartão.</string>
+    <string name="transparency_not_store">Não guardo nenhuma informação sua. Tudo é esquecido quando você fecha.</string>
+    <string name="transparency_not_govbr_password">Nunca peço a sua senha do Gov.br. Você só digita a senha na tela do próprio INSS.</string>
+    <string name="transparency_reassurance">Você está no comando. Pode fechar a faixa de ajuda quando quiser.</string>
+    <string name="transparency_consent_button">Entendi, pode continuar</string>
+
+    <!-- =================================================================== -->
+    <!-- Onboarding de permissões -->
+    <!-- =================================================================== -->
+    <string name="onboarding_title">Agora vamos liberar duas coisinhas</string>
+    <string name="onboarding_subtitle">São dois ajustes rápidos no seu celular para que eu possa te acompanhar. Eu te mostro onde tocar em cada um.</string>
+
+    <!-- Permissão de acessibilidade -->
+    <string name="onboarding_accessibility_title">1. Deixar eu ler a tela</string>
+    <string name="onboarding_accessibility_desc">Isso me permite enxergar os botões do Meu INSS para te dizer, com calma, onde tocar. Lembre-se: só leio nomes e textos, nunca a sua senha.</string>
+    <string name="onboarding_accessibility_button">Liberar a leitura da tela</string>
+    <string name="onboarding_accessibility_success">Pronto! Já consigo ler a tela ✅</string>
+    <string name="onboarding_accessibility_pending">Ainda falta liberar a leitura da tela</string>
+
+    <!-- Permissão de sobreposição -->
+    <string name="onboarding_overlay_title">2. Deixar a faixinha azul aparecer</string>
+    <string name="onboarding_overlay_desc">Isso me permite mostrar a faixinha azul de ajuda no topo da tela, por cima do Meu INSS, com a dica do próximo passo.</string>
+    <string name="onboarding_overlay_button">Liberar a faixa de ajuda</string>
+    <string name="onboarding_overlay_success">Pronto! A faixa de ajuda já pode aparecer ✅</string>
+    <string name="onboarding_overlay_pending">Ainda falta liberar a faixa de ajuda</string>
+
+    <!-- Estados gerais do onboarding -->
+    <string name="onboarding_all_set_title">Tudo prontinho!</string>
+    <string name="onboarding_all_set_desc">Agora é só me contar o que você precisa e abrir o Meu INSS. Eu te acompanho no resto.</string>
+    <string name="onboarding_missing_one">Falta só mais um passinho para terminarmos.</string>
+    <string name="onboarding_missing_both">Vamos liberar os dois passinhos acima para eu poder te ajudar.</string>
+    <string name="onboarding_continue_button">Começar a usar</string>
+    <string name="onboarding_open_settings_hint">Vou abrir os ajustes do seu celular. Depois de ativar, é só voltar para esta tela.</string>
+
+    <!-- =================================================================== -->
+    <!-- Contingência local (quando a ajuda inteligente está fora do ar) -->
+    <!-- =================================================================== -->
+    <string name="contingency_generic">Tive uma dificuldade para carregar a dica agora, mas não se preocupe. Aguarde um pouquinho que já tento de novo. 💙</string>
+    <string name="contingency_wait">Estou com uma dificuldade momentânea aqui. Respire fundo, aguarde um instante e eu volto a te orientar. 💙</string>
+    <string name="contingency_unknown_screen">Essa tela eu ainda não conheço bem e minha ajuda está um pouco lenta agora. Espere um pouquinho. Se continuar difícil, você pode procurar ajuda no CRAS ou no INSS. 💙</string>
+
+    <!-- =================================================================== -->
+    <!-- Encaminhamento ao atendimento presencial (CRAS / INSS) -->
+    <!-- =================================================================== -->
+    <string name="in_person_title">Vamos resolver isso pessoalmente</string>
+    <string name="in_person_message">Essa parte é mais fácil de resolver com uma pessoa te atendendo. Você pode procurar o CRAS do seu bairro ou uma agência do INSS. É só levar seu documento com foto. Pode ir tranquilo(a), eles vão te ajudar. 💙</string>
+    <string name="in_person_phone_hint">Se preferir, você também pode ligar para o INSS no número 135. A ligação é gratuita.</string>
+
+    <!-- =================================================================== -->
+    <!-- Refino do chat (sugestões e estados) -->
+    <!-- =================================================================== -->
+    <string name="chat_suggestions_title">Se quiser, toque em uma destas ideias:</string>
+    <string name="chat_suggestion_extrato">Quero ver meu extrato de pagamento</string>
+    <string name="chat_suggestion_pericia">Preciso agendar uma perícia médica</string>
+    <string name="chat_suggestion_aposentadoria">Quero saber da minha aposentadoria</string>
+    <string name="chat_suggestion_prova_vida">Preciso fazer a prova de vida</string>
+    <string name="chat_sending">Só um instante, estou pensando…</string>
+    <string name="chat_error_fallback">Tive uma dificuldade para responder agora. Vamos tentar de novo daqui a pouquinho? 💙</string>
+    <string name="chat_input_desc">Escreva aqui o que você precisa</string>
+    <string name="chat_bubble_user_desc">Sua mensagem</string>
+    <string name="chat_bubble_assistant_desc">Mensagem do seu ajudante</string>
+
+    <!-- =================================================================== -->
+    <!-- Modo Exploração / Mapeamento (ajustes avançados) - tarefa 15.3 -->
+    <!-- =================================================================== -->
+    <string name="exploration_title">Ajustes avançados (mapeamento)</string>
+    <string name="exploration_switch_label">Modo Mapeamento</string>
+    <string name="exploration_counts">Telas capturadas: %1$d · Transições: %2$d</string>
+    <string name="exploration_file_label">Arquivo exportado:</string>
+    <string name="exploration_export_btn">Exportar agora</string>
+    <string name="exploration_reset_btn">Limpar mapa</string>
+    <string name="exploration_export_ok">Mapa exportado em: %1$s</string>
+    <string name="exploration_export_fail">Não foi possível exportar o mapa. Tente novamente.</string>
+    <string name="exploration_reset_ok">Mapa limpo.</string>
+    <string name="exploration_instructions">Ligue o modo, navegue pelo Meu INSS, depois toque em Exportar. Puxe o arquivo com: adb pull &lt;caminho&gt;</string>
+    <!-- Controle de limpar o grafo aprendido persistido (Learned_Graph_Store) - tarefa 16.4 (Req 19.7/19.8) -->
+    <string name="exploration_learning_title">Aprendizado salvo neste aparelho</string>
+    <string name="exploration_learning_path_label">Arquivo do aprendizado:</string>
+    <string name="exploration_clear_learning">Limpar aprendizado</string>
+    <string name="exploration_learning_cleared">Aprendizado apagado. Vamos recomeçar do zero quando você quiser. 💙</string>
+
+    <!-- =================================================================== -->
+    <!-- UX da tela de chat: ícone de ajustes + aviso de permissão -->
+    <!-- =================================================================== -->
+    <string name="settings_icon_desc">Abrir os ajustes</string>
+    <string name="settings_sheet_title">Ajustes</string>
+    <string name="permission_revoked_warning">Permissões desativadas — toque para reativar</string>
+</resources>

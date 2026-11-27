@@ -1,0 +1,489 @@
+/* ==========================================================================
+   Conecta Cidadão — Demonstração web (estática, sem dependências)
+   Paleta: faixa azul do overlay = fundo #2C3E50, borda #3498DB, texto branco.
+   Telas do INSS: claras (#FFFFFF / #F2F4F7) com cabeçalho azul #2C5AA0.
+   ========================================================================== */
+
+:root {
+  --conecta-band: #2C3E50;      /* fundo da faixa azul (overlay real) */
+  --conecta-accent: #3498DB;    /* borda / destaque da faixa */
+  --inss-header: #2C5AA0;       /* cabeçalho azul das telas do Meu INSS */
+  --inss-bg: #F2F4F7;           /* fundo claro das telas */
+  --surface: #FFFFFF;
+  --text: #1A2230;
+  --text-muted: #51607a;
+  --on-dark: #FFFFFF;
+  --highlight: #FFD24A;         /* contorno/brilho do elemento a tocar */
+  --page-bg: #E9EEF5;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(18, 32, 55, 0.18);
+  --focus: 3px solid #0B5FFF;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, system-ui, -apple-system, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--page-bg);
+}
+
+.container {
+  width: min(1040px, 92vw);
+  margin-inline: auto;
+}
+
+/* Acessibilidade: foco bem visível */
+a:focus-visible,
+button:focus-visible {
+  outline: var(--focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--conecta-band);
+  color: var(--on-dark);
+  padding: 10px 16px;
+  z-index: 100;
+  border-radius: 0 0 8px 0;
+  font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+
+/* ----------------------------- Cabeçalho -------------------------------- */
+.demo-header {
+  background: linear-gradient(160deg, #2C3E50 0%, #22303f 100%);
+  color: var(--on-dark);
+  padding: 28px 0 32px;
+}
+.eyebrow {
+  margin: 0 0 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #9ecbf0;
+}
+.demo-header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  line-height: 1.15;
+}
+.demo-header .sep { color: var(--conecta-accent); }
+.lead {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+  max-width: 62ch;
+  color: #e9f2fb;
+}
+.demo-disclaimer {
+  display: inline-block;
+  margin: 0 0 14px;
+  background: rgba(52, 152, 219, 0.18);
+  border: 1px solid var(--conecta-accent);
+  color: #eaf4fc;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.demo-home { margin: 0; }
+.demo-home a {
+  color: #bfe0fa;
+  font-weight: 600;
+  text-decoration: none;
+}
+.demo-home a:hover { text-decoration: underline; }
+
+/* ----------------------------- Seletor ---------------------------------- */
+.selector { padding: 26px 0 6px; }
+.selector-titulo {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.tab {
+  flex: 1 1 200px;
+  min-height: 52px;
+  padding: 12px 16px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--conecta-band);
+  background: var(--surface);
+  border: 2px solid #c9d4e3;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+.tab:hover { border-color: var(--conecta-accent); }
+.tab:active { transform: translateY(1px); }
+.tab.is-active {
+  background: var(--conecta-band);
+  border-color: var(--conecta-accent);
+  color: var(--on-dark);
+}
+
+/* ------------------------------- Palco ---------------------------------- */
+.stage { padding: 20px 0 48px; }
+.stage-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Moldura do celular */
+.phone {
+  position: relative;
+  flex: 0 0 auto;
+  width: 360px;
+  max-width: 92vw;
+  aspect-ratio: 9 / 19;
+  background: #10151c;
+  border-radius: 38px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+}
+.phone-notch {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 22px;
+  background: #10151c;
+  border-radius: 0 0 14px 14px;
+  z-index: 5;
+}
+.phone-screen {
+  position: relative;
+  height: 100%;
+  background: var(--inss-bg);
+  border-radius: 26px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Faixa azul do Conecta (overlay) */
+.blue-band {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--conecta-band);
+  border-bottom: 4px solid var(--conecta-accent);
+  color: var(--on-dark);
+  padding: 14px 16px;
+  min-height: 78px;
+  z-index: 4;
+}
+.blue-band-avatar {
+  font-size: 1.7rem;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+.blue-band-text {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* Área das telas fake do INSS */
+.inss-screen {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  background: var(--inss-bg);
+}
+
+/* Transição suave de troca de tela */
+.screen-fade {
+  animation: fade-in 0.35s ease;
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cabeçalho das telas do Meu INSS */
+.inss-topbar {
+  background: var(--inss-header);
+  color: #fff;
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.inss-topbar .inss-back { font-size: 1.2rem; opacity: 0.9; }
+
+.inss-body { padding: 14px 14px 18px; }
+.inss-greeting {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 2px 0 12px;
+}
+.inss-section-title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin: 14px 0 8px;
+  font-weight: 700;
+}
+.inss-note {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin: 6px 0 12px;
+  line-height: 1.4;
+}
+
+/* Item de lista / cartão de serviço (tela fake) */
+.inss-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid #dde4ee;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  min-height: 52px;
+  cursor: default;
+  font-family: inherit;
+}
+.inss-item .inss-ico {
+  font-size: 1.3rem;
+  flex: 0 0 auto;
+}
+.inss-item .inss-arrow {
+  margin-left: auto;
+  color: var(--text-muted);
+}
+
+/* Grid de atalhos no dashboard */
+.inss-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.inss-grid .inss-item { flex-direction: column; text-align: center; gap: 6px; }
+.inss-grid .inss-item .inss-arrow { display: none; }
+
+/* Botão primário (Buscar / Baixar Documento / Avançar) */
+.inss-primary {
+  display: block;
+  width: 100%;
+  background: var(--inss-header);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 14px;
+  cursor: default;
+  font-family: inherit;
+  min-height: 52px;
+}
+
+/* Campos (período, contato) — ilustrativos */
+.inss-field {
+  background: var(--surface);
+  border: 1px solid #dde4ee;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.inss-field .inss-field-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.inss-field .inss-field-value {
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Destaque do elemento a tocar (contorno + brilho) */
+.target {
+  position: relative;
+  border-color: var(--highlight) !important;
+  box-shadow: 0 0 0 3px var(--highlight), 0 0 18px 2px rgba(255, 210, 74, 0.7);
+  cursor: pointer;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+.target.inss-primary {
+  box-shadow: 0 0 0 3px var(--highlight), 0 0 18px 2px rgba(255, 210, 74, 0.7);
+}
+.target .inss-tap-hint {
+  position: absolute;
+  top: -10px;
+  right: -8px;
+  font-size: 1.4rem;
+  animation: finger 1.2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 3px var(--highlight), 0 0 10px 1px rgba(255, 210, 74, 0.55); }
+  50% { box-shadow: 0 0 0 4px var(--highlight), 0 0 22px 5px rgba(255, 210, 74, 0.85); }
+}
+@keyframes finger {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+
+/* Tela de conclusão acolhedora */
+.inss-done {
+  text-align: center;
+  padding: 30px 18px;
+}
+.inss-done .inss-done-emoji { font-size: 3rem; }
+.inss-done h3 {
+  margin: 10px 0 8px;
+  font-size: 1.4rem;
+  color: var(--inss-header);
+}
+.inss-done p {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* ------------------------------ Painel ---------------------------------- */
+.panel {
+  flex: 1 1 300px;
+  max-width: 420px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+.progress { margin-bottom: 18px; }
+.progress-label {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+.progress-track {
+  height: 12px;
+  background: #dbe3ee;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: var(--conecta-accent);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+.progress-dots {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  margin: 10px 0 0;
+}
+.progress-dots li {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #c3cedd;
+}
+.progress-dots li.is-done { background: var(--conecta-accent); }
+.progress-dots li.is-current {
+  background: var(--conecta-band);
+  box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.22);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.ctrl {
+  min-height: 52px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--conecta-band);
+  background: #eef2f8;
+  border: 2px solid #c9d4e3;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.1s ease;
+}
+.ctrl:hover { border-color: var(--conecta-accent); }
+.ctrl:active { transform: translateY(1px); }
+.ctrl:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.ctrl--primary {
+  background: var(--conecta-band);
+  color: var(--on-dark);
+  border-color: var(--conecta-band);
+}
+.ctrl--primary:hover { border-color: var(--conecta-accent); }
+.ctrl--wide { grid-column: 1 / -1; }
+
+.panel-hint {
+  margin: 16px 0 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* ------------------------------ Rodapé ---------------------------------- */
+.demo-footer {
+  background: var(--conecta-band);
+  color: #cdd9e6;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.92rem;
+}
+.demo-footer p { margin: 0; }
+
+/* --------------------------- Responsividade ----------------------------- */
+@media (max-width: 760px) {
+  .stage-inner { flex-direction: column; align-items: center; }
+  .panel { max-width: 360px; width: 92vw; }
+}
+
+/* --------------------- Respeita reduzir movimento ----------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .screen-fade,
+  .target,
+  .target .inss-tap-hint,
+  .progress-fill { animation: none !important; transition: none !important; }
+}

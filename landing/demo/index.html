@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Demonstração simulada do Conecta Cidadão: veja no navegador como o app guia o cidadão, passo a passo, nas telas do Meu INSS. Telas ilustrativas, sem o app real." />
+  <meta name="theme-color" content="#2C3E50" />
+  <title>Conecta Cidadão — Demonstração</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#palco">Pular para a demonstração</a>
+
+  <header class="demo-header">
+    <div class="container">
+      <p class="eyebrow">Projeto acadêmico</p>
+      <h1>Conecta Cidadão <span class="sep" aria-hidden="true">—</span> Demonstração</h1>
+      <p class="lead">
+        Veja, direto no navegador e sem instalar nada, como o app desenha uma
+        <strong>faixa azul</strong> sobre a tela do Meu INSS e guia o cidadão,
+        passo a passo, até concluir o que precisa.
+      </p>
+      <p class="demo-disclaimer" role="note">
+        <span aria-hidden="true">ℹ️</span>
+        Demonstração simulada — telas ilustrativas. Não é o aplicativo real nem o site oficial do INSS.
+      </p>
+      <p class="demo-home"><a href="../index.html">← Voltar para a página inicial</a></p>
+    </div>
+  </header>
+
+  <main id="palco">
+    <!-- Seletor de fluxo -->
+    <section class="selector" aria-labelledby="selector-titulo">
+      <div class="container">
+        <h2 id="selector-titulo" class="selector-titulo">Escolha o que demonstrar</h2>
+        <div class="tabs" role="tablist" aria-label="Fluxos disponíveis para demonstração">
+          <button class="tab is-active" role="tab" id="tab-extrato" aria-selected="true" aria-controls="palco-telefone" data-flow="extrato" type="button">
+            Ver extrato
+          </button>
+          <button class="tab" role="tab" id="tab-pericia" aria-selected="false" aria-controls="palco-telefone" data-flow="pericia" type="button">
+            Benefício por incapacidade
+          </button>
+          <button class="tab" role="tab" id="tab-calendario" aria-selected="false" aria-controls="palco-telefone" data-flow="calendario" type="button">
+            Calendário de pagamento
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Palco com o celular -->
+    <section class="stage" aria-labelledby="selector-titulo">
+      <div class="container stage-inner">
+
+        <!-- Celular (moldura) -->
+        <div class="phone" id="palco-telefone" role="group" aria-label="Simulação da tela do Meu INSS com a orientação do Conecta Cidadão">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+
+            <!-- Faixa azul do Conecta (overlay) -->
+            <div class="blue-band" id="blue-band" role="status" aria-live="polite">
+              <span class="blue-band-avatar" aria-hidden="true">👴</span>
+              <p class="blue-band-text" id="blue-band-text">Vamos começar juntos. 😊</p>
+            </div>
+
+            <!-- Área das telas fake do INSS (preenchida pelo script) -->
+            <div class="inss-screen" id="inss-screen" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- Painel lateral: progresso + controles -->
+        <div class="panel">
+          <div class="progress" aria-label="Progresso da demonstração">
+            <p class="progress-label">
+              Passo <span id="step-current">1</span> de <span id="step-total">4</span>
+            </p>
+            <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="progress-bar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <ul class="progress-dots" id="progress-dots" aria-hidden="true"></ul>
+          </div>
+
+          <div class="controls" role="group" aria-label="Controles da demonstração">
+            <button class="ctrl" id="btn-prev" type="button">
+              <span aria-hidden="true">←</span> Anterior
+            </button>
+            <button class="ctrl ctrl--primary" id="btn-pause" type="button" aria-pressed="false">
+              <span id="btn-pause-label">Pausar</span>
+            </button>
+            <button class="ctrl" id="btn-next" type="button">
+              Próximo <span aria-hidden="true">→</span>
+            </button>
+            <button class="ctrl ctrl--wide" id="btn-restart" type="button">
+              <span aria-hidden="true">↺</span> Reiniciar
+            </button>
+          </div>
+
+          <p class="panel-hint">
+            Avança sozinho a cada poucos segundos. Você também pode tocar no item
+            destacado na tela, ou usar os botões para narrar no seu ritmo.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="container">
+      <p>
+        Conecta Cidadão — tecnologia com paciência, para a autonomia de todos.
+        Demonstração simulada, sem vínculo oficial com o INSS ou o Gov.br.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
